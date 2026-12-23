@@ -1,0 +1,7 @@
+You're curious about where CSS is taught in our course.
+
+CSS is actually covered in the 16th video of our Sigma web development course. In that video, you'll learn how to resize an element using CSS. To be more specific, you can find the relevant information at around 15 seconds into the video. At this timestamp, the instructor explains how to resize an element without having to reset it from CSS.
+
+If you want to learn more about CSS in our course, I recommend checking out the 16th video. You can find it in our video library, and just search for "16 - CodeWithHarry (360p, h264).mp4". From there, you can navigate to the relevant timestamp to see the explanation.
+
+Does that help?
